@@ -1,0 +1,75 @@
+body{
+    font-family: Montserrat, sans-serif;
+    padding-bottom: 3000px;
+    
+  
+}
+button{
+    cursor: pointer;
+}
+
+.asad-picture{
+ border: solid 1px black;
+ background-color: rgb(216, 209, 209);
+ border-radius: 5px;
+ height: 300px;
+ object-fit: cover;
+ margin-right: 80px;
+ margin-left: 80px;
+}
+h2{
+    color: white;
+}
+.header{
+    
+}
+
+.header-flex-container{
+    display: flex;
+    flex-direction: column;
+}
+
+.header-container{
+}
+.span{
+    color: rgb(2, 170, 176);
+}
+.bio{
+    line-height: 2;
+    color: white;
+    margin-right: 55px;
+
+}
+.know-more-button{
+    color: rgb(2, 170, 176);
+    border: solid 2px rgb(2, 170, 176);
+    font-size: 24px;
+    font-weight: 700;
+    padding: 8px 16px 8px 16px;
+    margin-top: 10px;
+}
+.aboutme-container-flex{
+    display: grid;
+    grid-template-columns: 400px 1fr;
+   
+}
+.about-solo-container-flex{
+    display:flex;
+    justify-content: center;
+}
+.aboutme-container-whole{
+    background-color: solid 2px rgb(2, 170, 176);
+    background-color:  rgb(2, 170, 176);
+    height: 450px;
+    margin-top: 10px;
+
+}
+.resume{
+    background-color: rgb(2, 170, 176);
+    border: solid 2px white;
+    color: white;
+    font-size: 16px;
+    font-weight: 700;
+    padding: 8px 16px 8px 16px;
+    margin-top: 10px;
+}
